@@ -1,8 +1,6 @@
 
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="black_or_white">#FFFFFF</color>
-
     <color name="background_app">#101018</color>
     <color name="background_app_error">#241018</color>
     <color name="background_overlay">#99000000</color>
@@ -11,33 +9,24 @@
     <color name="background_menu_top_error">#9C2D2D</color>
     <color name="background_menu_element">#241A3D</color>
     <color name="background_ripple_effect">#665A8A</color>
-
     <color name="button_background">#2A2140</color>
     <color name="button_background_selected">#49316F</color>
     <color name="dialog_background">#171421</color>
-
     <color name="menu_bar">#171421</color>
     <color name="menu_bar_text">#FFFFFF</color>
     <color name="menu_overlay">#BE000000</color>
     <color name="menu_progress">#A78BFA</color>
-
     <color name="background_item">#E6262233</color>
     <color name="background_item_selected">#D83D2C55</color>
     <color name="background_item_disabled">#D9443344</color>
     <color name="background_sponsor_intermediate">#CCFFCB8B</color>
     <color name="background_sponsor_advanced">#CCFDA28A</color>
-
     <color name="edit_box_fill">#242033</color>
     <color name="edit_box_fill_selected">#382653</color>
-
     <color name="mod_category_fill">#804B3B70</color>
     <color name="text_background_fill">#B31A1722</color>
-
     <color name="settings_category">#8B5CF6</color>
-
     <color name="favorite_color">#FA7C7C</color>
-
     <color name="icon_color">#FFFFFF</color>
-
     <color name="primary_text">#FFFFFF</color>
 </resources>
